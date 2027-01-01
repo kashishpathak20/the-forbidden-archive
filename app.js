@@ -1,4 +1,4 @@
-import { catalog } from './data/catalog.js';
+import { catalog } from './catalog.js';
 const app = document.querySelector('#app');
 const nav = [...document.querySelectorAll('[data-route]')];
 let route = location.hash.slice(1) || 'home';
